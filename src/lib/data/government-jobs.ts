@@ -153,4 +153,44 @@ Interested and eligible candidates must submit their applications online through
         featured: false,
         status: 'open'
     },
+    {
+        id: 3,
+        slug: 'dhaka-south-city-corporation-job-circular-2026',
+        title: 'Dhaka South City Corporation Job Circular 2026',
+        organization: 'Dhaka South City Corporation (DSCC)',
+        category: 'government',
+        employmentType: 'full-time',
+        location: 'Dhaka, Bangladesh',
+        vacancies: 6,
+        salary: 'Grade 16 (BDT 9,300–22,490/month)',
+        education: 'HSC or equivalent with at least second division or equivalent GPA.',
+        experience: 'Not specified.',
+        ageLimit: '18–32 years',
+        applicationStartDate: '24-11-2026',
+        applicationDeadline: '15-12-2026',
+        publishedAt: '18-11-2026',
+        description: `Dhaka South City Corporation (DSCC) has published a recruitment circular for 6 vacancies in the Registration Assistant (Birth-Death Registration) position.
+    
+    Position: Registration Assistant (Birth-Death Registration)
+    Vacancies: 6
+    Grade: 16
+    Salary: BDT 9,300–22,490.
+    
+    Candidates must have HSC or equivalent qualifications with at least second division or equivalent GPA. Required typing speed is 20 words per minute in both Bangla and English.
+    
+    Applications will be accepted online through the official DSCC Teletalk portal.`,
+        responsibilities: [],
+        requirements: [
+            'HSC or equivalent with at least second division or equivalent GPA.',
+            'Bangla typing speed: 20 words per minute.',
+            'English typing speed: 20 words per minute.',
+            'Computer operating skills.',
+            'Age: 18–32 years.'
+        ],
+        applicationInstructions: 'Apply online through https://dscc.teletalk.com.bd. Applications start on 24-11-2026 at 10:00 AM and close on 15-12-2026 at 04:00 PM.',
+        applicationLink: 'https://dscc.teletalk.com.bd',
+        officialNoticeLink: 'https://dscc.teletalk.com.bd/dscc_2024_2026/docs/DSCC20261118.pdf',
+        featured: false,
+        status: 'open'
+    },
 ];
