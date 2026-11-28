@@ -82,5 +82,75 @@ Interested and eligible candidates must submit their applications online through
         officialNoticeLink: 'https://tax6.teletalk.com.bd/docs/TAX620261018.pdf',
         featured: false,
         status: 'open'
-    }
+    },
+    {
+        id: 2,
+        slug: 'taxes-zone-24-dhaka-job-circular-2026',
+        title: 'Taxes Zone-24, Dhaka Job Circular 2026',
+        organization: 'Office of the Commissioner of Taxes, Taxes Zone-24, Dhaka',
+        category: 'government',
+        employmentType: 'full-time',
+        location: 'Dhaka, Bangladesh',
+        vacancies: 62,
+        salary: 'Grade 13–20 (BDT 8,250–26,590/month, depending on position)',
+        education: 'Educational qualifications vary by position, ranging from SSC to a university degree.',
+        experience: 'Fresh candidates may apply if they meet the respective post requirements.',
+        ageLimit: 'As specified in the official recruitment circular.',
+        applicationStartDate: '01-12-2026',
+        applicationDeadline: '21-12-2026',
+        publishedAt: '18-10-2026',
+    
+        description: `The Office of the Commissioner of Taxes, Taxes Zone-24, Dhaka, under the Internal Resources Division, Ministry of Finance, has published a government recruitment circular for 62 vacancies across six different categories.
+    
+    Available positions:
+    
+    1. Personal Assistant (ব্যক্তিগত সহকারী) – 2 vacancies
+       Grade 13 – BDT 11,000–26,590
+    
+    2. Head Assistant (প্রধান সহকারী) – 10 vacancies
+       Grade 13 – BDT 11,000–26,590
+    
+    3. Upper Division Assistant (উচ্চমান সহকারী) – 16 vacancies
+       Grade 14 – BDT 10,200–24,680
+    
+    4. Stenotypist-Cum-Computer Operator (সাঁট-মুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর) – 10 vacancies
+       Grade 14 – BDT 10,200–24,680
+    
+    5. Office Assistant-Cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক) – 14 vacancies
+       Grade 16 – BDT 9,300–22,490
+    
+    6. Office Sohayok (অফিস সহায়ক) – 10 vacancies
+       Grade 20 – BDT 8,250–20,010
+    
+    Eligible candidates can apply online through the official TAX24 Teletalk application portal.
+    
+    The online application process will begin on 1 December 2026 at 09:00 AM and end on 21 December 2026 at 04:00 PM.
+    
+    Candidates should carefully review the official recruitment notice for detailed educational qualifications, typing and shorthand requirements, age limits, application fees, and other eligibility conditions before applying.`,
+    
+        responsibilities: [
+            'Perform duties and responsibilities associated with the selected position.',
+            'Follow applicable government service rules and departmental instructions.',
+            'Maintain official records, documents, and administrative activities as required.',
+            'Carry out additional duties assigned by the respective departmental authorities.'
+        ],
+    
+        requirements: [
+            'Meet the educational qualifications specified for the selected position in the official circular.',
+            'Candidates for Personal Assistant, Head Assistant, and Upper Division Assistant positions must meet the specified university degree requirements.',
+            'Candidates for Stenotypist-Cum-Computer Operator must meet the prescribed shorthand and computer typing speed requirements.',
+            'Candidates for Office Assistant-Cum-Computer Typist must meet the specified educational and computer typing requirements.',
+            'Candidates for Office Sohayok must possess the required SSC or equivalent qualification.',
+            'Meet the applicable age limit and other eligibility conditions.',
+            'Provide accurate information and required documents during the online application process.'
+        ],
+    
+        applicationInstructions: 'Visit the official TAX24 Teletalk application portal at https://tax24.teletalk.com.bd. Select your desired position, complete the online application form, upload the required photograph and signature, carefully review the information, and submit the application. Pay the application fee according to the instructions provided in the official recruitment circular. Download and preserve the Applicant’s Copy and payment confirmation for future reference. Online applications will be accepted from 01-12-2026 at 09:00 AM until 21-12-2026 at 04:00 PM.',
+    
+        applicationLink: 'https://tax24.teletalk.com.bd',
+        officialNoticeLink: 'https://tax24.teletalk.com.bd/tax24_2026/docs/TAX241125.pdf',
+    
+        featured: false,
+        status: 'open'
+    },
 ];
