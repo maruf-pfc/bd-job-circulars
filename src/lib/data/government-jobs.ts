@@ -373,4 +373,92 @@ Eligible permanent residents of Dhaka district can apply online through the offi
     featured: false,
     status: 'open'
 },
+    {
+    id: 7,
+    slug: 'nsi-job-circular-2026',
+    title: 'NSI Job Circular 2026',
+    organization: 'Department under the Chief Adviser’s/Prime Minister’s Office (NSI)',
+    category: 'government',
+    employmentType: 'full-time',
+    location: 'Dhaka, Bangladesh',
+    vacancies: 766,
+    salary: 'Grade 9–20 (BDT 20,000–105,900/month under National Pay Scale 2026)',
+    education: "Educational qualifications vary by position, ranging from JSC/Class 8 and SSC to HSC, a Bachelor's degree (including Science, Commerce, Engineering/EEE/ETE, or CSE/IT/ICT), or a Master's degree.",
+    experience: 'Relevant technical skills, trade course/darkroom experience, driving license, or shorthand/typing speeds required for specific posts; fresh candidates eligible where applicable.',
+    ageLimit: '18–32 years as of 01-11-2026 (up to 40 years for departmental candidates of Posts 6, 10, and 12; relaxable for ex-armed forces/police in Post 11)',
+    applicationStartDate: '03-12-2026',
+    applicationDeadline: '23-12-2026',
+    publishedAt: '2026',
+    description: `A government recruitment circular has been published for 766 vacancies across 17 categories under Grades 9 to 20 in an agency under the Chief Adviser’s/Prime Minister’s Office.
+
+Available positions:
+
+1. Assistant Director (সহকারী পরিচালক) – 158 vacancies
+   Grade 9 – BDT 44,000–105,900
+
+2. Telephone Engineer (টেলিফোন ইঞ্জিনিয়ার) – 1 vacancy
+   Grade 9 – BDT 44,000–105,900
+
+3. Assistant Programmer (সহকারী প্রোগ্রামার) – 1 vacancy
+   Grade 9 – BDT 44,000–105,900
+
+4. Field Officer (ফিল্ড অফিসার) – 93 vacancies
+   Grade 10 – BDT 32,000–77,300
+
+5. Computer Operator (কম্পিউটার অপারেটর) – 4 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+6. Steno-Typist-Cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর) – 3 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+7. Accountant-Cum-Cashier (অ্যাকাউনট্যান্ট কাম-ক্যাশিয়ার) – 7 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+8. Computer Technician (কম্পিউটার টেকনিশিয়ান) – 1 vacancy
+   Grade 14 – BDT 23,500–56,800
+
+9. Photographer (ফটোগ্রাফার) – 2 vacancies
+   Grade 14 – BDT 23,500–56,800
+
+10. Stenotypist-Cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর) – 20 vacancies
+    Grade 14 – BDT 23,500–56,800
+
+11. Wireless Operator (ওয়্যারলেস অপারেটর) – 23 vacancies
+    Grade 15 – BDT 22,800–55,200
+
+12. Office Assistant-Cum-Computer Typist (অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক) – 54 vacancies
+    Grade 16 – BDT 21,900–52,900
+
+13. Driver (গাড়িচালক) – 12 vacancies
+    Grade 16 – BDT 21,900–52,900
+
+14. Field Staff (ফিল্ড স্টাফ) – 288 vacancies
+    Grade 17 – BDT 21,400–51,900
+
+15. Despatch Rider (ডেসপ্যাচ রাইডার) – 2 vacancies
+    Grade 18 – BDT 21,000–50,900
+
+16. Darkroom Assistant (ডার্করুম অ্যাসিসট্যান্ট) – 1 vacancy
+    Grade 18 – BDT 21,000–50,900
+
+17. Office Sahayak (অফিস সহায়ক) – 76 vacancies
+    Grade 20 – BDT 20,000–48,400
+
+Eligible permanent citizens of Bangladesh can apply online through http://ndr.teletalk.com.bd from 03-12-2026 at 08:00 PM until 23-12-2026 at 08:00 PM, and pay the fee via SMS within 72 hours (by 26-12-2026 at 08:00 PM).`,
+    responsibilities: [
+        'Perform duties and responsibilities associated with the selected post under the recruiting agency.',
+        'Follow applicable government service rules, departmental directives, and examination regulations (including bringing no mobile phone or electronic devices into the exam center).',
+        'Carry out administrative, field, technical, engineering, shorthand/typing, accounting, driving, photography/darkroom, wireless/telegraph, or office support duties according to the assigned role.'
+    ],
+    requirements: [
+        'Must be a permanent citizen of Bangladesh and meet the age limit of 18–32 years as of 01-11-2026 (subject to departmental relaxation up to 40 years or ex-armed forces/police relaxation where specified).',
+        'Meet the post-specific educational qualifications, physical height/chest measurements (for Field Officer and Field Staff), shorthand/typing speeds, computer skills, trade/darkroom experience, or valid driving license requirements.',
+        'Submit the online application and pay the required fee within the specified deadline.'
+    ],
+    applicationInstructions: 'Visit http://ndr.teletalk.com.bd between 03-12-2026 (08:00 PM) and 23-12-2026 (08:00 PM). Complete the online application form, upload the required photograph and signature, verify all details, and submit to obtain a User ID and Applicant’s Copy. Within 72 hours of submission (no later than 26-12-2026 at 08:00 PM), pay the application fee (plus applicable VAT and commission) via two SMS to 16222 from a Teletalk pre-paid mobile number: BDT 200 for Posts 1–4, BDT 100 for Posts 5–13, and BDT 50 for Posts 14–17. Download or print and preserve the Applicant’s Copy and payment confirmation for future reference.',
+    applicationLink: 'http://ndr.teletalk.com.bd',
+    officialNoticeLink: 'https://teletalkjob.com/wp-content/uploads/2026/11/nsi-job-circular-2026-official-notice.pdf',
+    featured: true,
+    status: 'open'
+}
 ];
