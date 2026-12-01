@@ -193,4 +193,184 @@ Interested and eligible candidates must submit their applications online through
         featured: false,
         status: 'open'
     },
+    {
+    id: 4,
+    slug: 'department-of-agricultural-marketing-job-circular-2026',
+    title: 'Department of Agricultural Marketing (DAM) Job Circular 2026',
+    organization: 'Department of Agricultural Marketing (DAM), Ministry of Agriculture',
+    category: 'government',
+    employmentType: 'full-time',
+    location: 'Dhaka, Bangladesh',
+    vacancies: 97,
+    salary: 'Grade 12–20 (BDT 20,000–58,700/month under National Pay Scale 2026)',
+    education: "Educational qualifications vary by position, ranging from JSC/Class 8 and SSC to HSC, a 4-year Diploma in Agriculture, or a Bachelor's degree.",
+    experience: 'Fresh candidates may apply for most positions; valid heavy driving license and heavy vehicle driving proficiency required for Heavy Vehicle Driver.',
+    ageLimit: '18–32 years as of 01-11-2026 (18–35 years for Heavy Vehicle Driver)',
+    applicationStartDate: '16-11-2026',
+    applicationDeadline: '10-12-2026',
+    publishedAt: '09-11-2026',
+    description: `The Department of Agricultural Marketing (DAM), under the Ministry of Agriculture, has published a government recruitment circular for 97 vacancies across eight positions under Grades 12 to 20.
+
+Available positions:
+
+1. Field and Market Inspector (মাঠ ও বাজার পরিদর্শক) – 5 vacancies
+   Grade 12 – BDT 24,300–58,700
+
+2. Steno-Typist-Cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর) – 9 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+3. Computer Operator (কম্পিউটার অপারেটর) – 1 vacancy
+   Grade 13 – BDT 24,000–58,000
+
+4. Accountant (হিসাব রক্ষক) – 3 vacancies
+   Grade 14 – BDT 23,500–56,800
+
+5. Heavy Vehicle Driver (গাড়ী চালক (ভারী)) – 1 vacancy
+   Grade 15 – BDT 22,800–55,200
+
+6. Office Assistant-Cum-Computer Typist (অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক) – 39 vacancies
+   Grade 16 – BDT 21,900–52,900
+
+7. Cashier (ক্যাশিয়ার) – 1 vacancy
+   Grade 16 – BDT 21,900–52,900
+
+8. Office Sahayak (অফিস সহায়ক) – 38 vacancies
+   Grade 20 – BDT 20,000–48,400
+
+Eligible Bangladeshi citizens can apply online through the official DAM Teletalk application portal from 16-11-2026 at 10:00 AM until 10-12-2026 at 04:00 PM. Candidates must pay the application fee via SMS from a Teletalk pre-paid mobile number within 72 hours of submitting the online application.`,
+    responsibilities: [
+        'Perform duties and responsibilities associated with the selected position as specified by the Department of Agricultural Marketing.',
+        'Follow applicable government service rules, departmental instructions, and official directives.',
+        'Maintain accurate records, reports, typing/shorthand work, accounting/cash handling, vehicle operation, or general office support according to the assigned role.',
+        'Carry out additional official duties assigned by the competent authority.'
+    ],
+    requirements: [
+        'Must be a genuine citizen of Bangladesh and meet the age limit of 18–32 years (or 18–35 years for Heavy Vehicle Driver) as of 01-11-2026.',
+        'Meet the post-specific educational qualifications (JSC/Class 8, SSC, HSC, 4-year Diploma in Agriculture, or Bachelor’s degree in relevant disciplines).',
+        'Meet required shorthand/typing speeds, computer operating skills, computer aptitude test requirements, or valid heavy driving license requirements depending on the post.',
+        'Provide accurate information and present original certificates, NID/birth certificate, citizenship/character certificates, quota documents (if applicable), and an NOC (for government/semi-government/autonomous employees) during the viva.'
+    ],
+    applicationInstructions: 'Visit https://dam.teletalk.com.bd between 16-11-2026 (10:00 AM) and 10-12-2026 (04:00 PM). Complete the online application form, upload a recent color photograph (300x300 px, max 100KB) and signature (300x80 px, max 60KB), verify all details, and submit to get a User ID and Applicant’s Copy. Within 72 hours of submission, pay the non-refundable fee via two SMS to 16222 from a Teletalk pre-paid number: BDT 168 for Post 1 (Grade 12), BDT 112 for Posts 2–7 (Grades 13–16), and BDT 56 for Post 8 (Grade 20) or for underrepresented/PWD/third-gender applicants across all grades. Download and keep the Applicant’s Copy and payment confirmation for future reference.',
+    applicationLink: 'https://dam.teletalk.com.bd',
+    officialNoticeLink: 'https://dam.teletalk.com.bd/docs/DAM20261109.pdf',
+    featured: false,
+    status: 'open'
+},
+    {
+    id: 5,
+    slug: 'ministry-of-social-welfare-job-circular-2026',
+    title: 'Ministry of Social Welfare Job Circular 2026',
+    organization: 'Administration-1 Section, Ministry of Social Welfare',
+    category: 'government',
+    employmentType: 'full-time',
+    location: 'Dhaka, Bangladesh',
+    vacancies: 33,
+    salary: 'Grade 13–20 (BDT 20,000–58,000/month under National Pay Scale 2026)',
+    education: "Educational qualifications vary by position, ranging from SSC to HSC or a Bachelor's degree (including Science or Commerce).",
+    experience: 'Computer training, word processing/email/fax skills or aptitude tests required for technical/clerical posts; fresh graduates eligible where applicable.',
+    ageLimit: '18–32 years as of 01-12-2026 (up to 40 years for departmental candidates of Posts 1 and 4)',
+    applicationStartDate: '30-11-2026',
+    applicationDeadline: '20-12-2026',
+    publishedAt: '23-11-2026',
+    description: `The Administration-1 Section of the Ministry of Social Welfare, Bangladesh Secretariat, Dhaka, has published a government recruitment circular for 33 vacancies across seven positions under Grades 13 to 20.
+
+Available positions:
+
+1. Steno-Typist-Cum-Computer Operator (সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর) – 4 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+2. Computer Operator (কম্পিউটার অপারেটর) – 2 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+3. Cashier (ক্যাশিয়ার) – 1 vacancy
+   Grade 14 – BDT 23,500–56,800
+
+4. Office Assistant-Cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক) – 5 vacancies
+   Grade 16 – BDT 21,900–52,900
+
+5. Office Assistant-Cum-Computer Typist (Reserved for Accounts Cell) (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক (হিসাব কোষের জন্য সংরক্ষিত)) – 1 vacancy
+   Grade 16 – BDT 21,900–52,900
+
+6. Data Entry/Control Operator (ডাটা এন্ট্রি/কন্ট্রোল অপারেটর) – 1 vacancy
+   Grade 16 – BDT 21,900–52,900
+
+7. Office Sahayak (অফিস সহায়ক) – 19 vacancies
+   Grade 20 – BDT 20,000–48,400
+
+Eligible Bangladeshi citizens can apply online through the official MSW Teletalk application portal from 30-11-2026 at 10:00 AM until 20-12-2026 at 05:00 PM. Candidates must pay the application fee via SMS from a Teletalk pre-paid mobile number within 72 hours of submitting the online application.`,
+    responsibilities: [
+        'Perform duties and responsibilities associated with the selected position under the Ministry of Social Welfare.',
+        'Follow applicable government service rules, departmental instructions, and recruitment regulations (including Bangladesh Secretariat Non-Cadre Recruitment Rules, 2014 [Amended 2020], Accounts Cell Recruitment Rules, 2018, and Computer Personnel Recruitment Rules, 2019).',
+        'Carry out shorthand, computer typing/operation, data entry, cash handling, word processing/email/fax tasks, or office support duties according to the assigned role.',
+        'Perform additional official duties assigned by the competent authority.'
+    ],
+    requirements: [
+        'Must be a genuine citizen of Bangladesh and meet the age limit of 18–32 years as of 01-12-2026 (up to 40 years for departmental candidates of Posts 1 and 4).',
+        'Meet the post-specific educational qualifications (SSC, HSC, or Bachelor’s degree in relevant disciplines such as Science or Commerce).',
+        'Meet required shorthand/typing speeds, computer training/word processing/email/fax proficiency, or Standard Aptitude Test requirements depending on the post.',
+        'Provide accurate information and present original certificates, NID/birth certificate, citizenship/character certificates, quota documents (if applicable), and an NOC (for government/semi-government/autonomous employees) during the viva.'
+    ],
+    applicationInstructions: 'Visit https://msw.teletalk.com.bd between 30-11-2026 (10:00 AM) and 20-12-2026 (05:00 PM). Complete the online application form (selecting the appropriate Departmental Status if applicable), upload a color photograph (300x300 px, max 100KB) and signature (300x80 px, max 60KB), verify all details, and submit to get a User ID and Applicant’s Copy. Within 72 hours of submission, pay the non-refundable fee via two SMS to 16222 from a Teletalk pre-paid number: BDT 112 for Posts 1–6 (Grades 13–16) and BDT 56 for Post 7 (Grade 20) or for underrepresented/PWD/third-gender applicants across all grades. Download and keep the Applicant’s Copy and payment confirmation for future reference.',
+    applicationLink: 'https://msw.teletalk.com.bd',
+    officialNoticeLink: 'https://msw.teletalk.com.bd/msw2026/docs/msw2026%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97_%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF%20.pdf',
+    featured: false,
+    status: 'open'
+},
+    {
+    id: 6,
+    slug: 'taxes-zone-14-dhaka-job-circular-2026',
+    title: 'Taxes Zone-14, Dhaka Job Circular 2026',
+    organization: 'Office of the Commissioner of Taxes, Taxes Zone-14, Dhaka',
+    category: 'government',
+    employmentType: 'full-time',
+    location: 'Dhaka, Bangladesh',
+    vacancies: 49,
+    salary: 'Grade 13–20 (BDT 20,000–58,000/month under Pay and Allowances Order 2026)',
+    education: "Educational qualifications vary by position, ranging from SSC to HSC (at least second division or equivalent GPA) or a Bachelor's degree (including Science honours or at least second class/equivalent CGPA).",
+    experience: 'Computer word processing, email, and fax operation skills/experience or Standard Aptitude Test required for technical/clerical posts; fresh graduates eligible where applicable.',
+    ageLimit: '18–32 years as of 01-11-2026',
+    applicationStartDate: '22-11-2026',
+    applicationDeadline: '13-12-2026',
+    publishedAt: '15-11-2026',
+    description: `The Office of the Commissioner of Taxes, Taxes Zone-14, Dhaka, has published a government recruitment circular for 49 temporary vacancies across six categories under Grades 13 to 20, inviting applications from genuine permanent residents of Dhaka district.
+
+Available positions:
+
+1. Computer Operator (কম্পিউটার অপারেটর) – 1 vacancy
+   Grade 13 – BDT 24,000–58,000
+
+2. Head Assistant (প্রধান সহকারী) – 8 vacancies
+   Grade 13 – BDT 24,000–58,000
+
+3. Upper Division Assistant (উচ্চমান সহকারী) – 5 vacancies
+   Grade 14 – BDT 23,500–56,800
+
+4. Steno-Typist-Cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর) – 15 vacancies
+   Grade 14 – BDT 23,500–56,800
+
+5. Office Assistant-Cum-Office Computer Typist (অফিস সহকারী-কাম-অফিস কম্পিউটার মুদ্রাক্ষরিক) – 9 vacancies
+   Grade 16 – BDT 21,900–52,900
+
+6. Office Sahayak (অফিস সহায়ক) – 11 vacancies
+   Grade 20 – BDT 20,000–48,400
+
+Eligible permanent residents of Dhaka district can apply online through the official TAX14 Teletalk application portal from 22-11-2026 at 10:00 AM until 13-12-2026 at 05:00 PM. Candidates must pay the application fee via SMS from a Teletalk pre-paid mobile number within 72 hours of receiving their User ID.`,
+    responsibilities: [
+        'Perform duties and responsibilities associated with the selected position under Taxes Zone-14, Dhaka.',
+        'Follow applicable government service rules, departmental instructions, and recruitment regulations (including Tax Department 10th to 20th Grade Recruitment Rules, 2025, and Ministry of Public Administration rules where applicable).',
+        'Carry out computer operation, shorthand/typing, word processing, email/fax handling, administrative/assistant tasks, or office support duties according to the assigned role.',
+        'Perform additional official duties assigned by the competent authority.'
+    ],
+    requirements: [
+        'Must be a citizen of Bangladesh and a genuine permanent resident of Dhaka district (not married or pledged to marry a non-citizen, and not convicted by a criminal court), meeting the age limit of 18–32 years as of 01-11-2026.',
+        'Meet the post-specific educational qualifications (SSC, HSC with at least second division/equivalent GPA, or Bachelor’s degree/Science honours with required class/CGPA) and apply for only one post.',
+        'Meet required shorthand/typing speeds, word processing/email/fax experience, or Standard Aptitude Test requirements depending on the post, and pass written, practical (where applicable), and viva examinations.',
+        'Present original certificates, NID/birth certificate, district residency/citizenship certificate, character certificate, quota documents (if applicable), Applicant’s Copy, admit card color print, and an NOC (for government/semi-government/autonomous employees, plus civil surgeon fitness and police verification upon final selection) during the viva.'
+    ],
+    applicationInstructions: 'Visit https://tax14.teletalk.com.bd between 22-11-2026 (10:00 AM) and 13-12-2026 (05:00 PM) to apply for a single post. Complete the online application form (selecting Departmental Candidate if applicable for tax department employees), upload a color photograph (300x300 px, max 100KB) and signature (300x80 px, max 60KB), verify all details, and submit to get a User ID and Applicant’s Copy. Within 72 hours of submission, pay the non-refundable fee via two SMS to 16222 from a Teletalk pre-paid number: BDT 112 for Posts 1–5 (Grades 13–16) and BDT 56 for Post 6 (Grade 20) or for underrepresented/PWD/third-gender applicants across all posts. Download and print a color copy of the Applicant’s Copy and payment confirmation for future reference.',
+    applicationLink: 'https://tax14.teletalk.com.bd',
+    officialNoticeLink: 'https://tax14.teletalk.com.bd/docs/TAX1420261115.pdf',
+    featured: false,
+    status: 'open'
+},
 ];
